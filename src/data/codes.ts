@@ -61,7 +61,9 @@ export interface GameCode {
 // active codes; RadioTimes stale (Oct 1). Roblox game updated Nov 26; description has no codes.
 // 2026-11-28: re-checked — Beebom (Nov 3) and THG (modified Oct 19) unchanged, same 3
 // active codes. No new codes.
-export const CODES_LAST_CHECKED = "2026-11-28";
+// 2026-11-29: re-checked — Beebom (Nov 3) and THG (modified Oct 19) unchanged,
+// RadioTimes stale (Oct 1). Same 3 active codes, no new codes.
+export const CODES_LAST_CHECKED = "2026-11-29";
 
 export const CODES: GameCode[] = [
   {
