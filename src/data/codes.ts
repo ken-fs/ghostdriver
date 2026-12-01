@@ -65,7 +65,9 @@ export interface GameCode {
 // RadioTimes stale (Oct 1). Same 3 active codes, no new codes.
 // 2026-11-30: re-checked — Beebom (Nov 3) and THG (modified Oct 19) unchanged,
 // same 3 active codes. No new codes.
-export const CODES_LAST_CHECKED = "2026-11-30";
+// 2026-12-01: re-checked — Beebom and THG (modified Oct 19) unchanged, same 3
+// active codes. No new codes.
+export const CODES_LAST_CHECKED = "2026-12-01";
 
 export const CODES: GameCode[] = [
   {
