@@ -34,7 +34,7 @@ export default function GhostDriverRoblox() {
           Quick answer
         </Marquee>
         <p className="mt-4 text-dim">
-          Ghost Driver is a Roblox highway driving game made by {GAME.developer}. You earn
+          Roblox Ghost Driver is a highway driving game made by {GAME.developer}. You earn
           Cash by driving close to other cars, then spend it at the dealership. It&apos;s
           in {GAME.status.toLowerCase()}, so expect bugs and changes. New here? Start
           with the <Link href="/beginner-guide/">beginner guide</Link> and grab free Cash
