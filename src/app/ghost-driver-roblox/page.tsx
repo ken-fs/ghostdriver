@@ -5,9 +5,9 @@ import { GAME, GAMEPLAY_LOOP } from "@/data/game";
 import { SITE } from "@/lib/site";
 
 export const metadata = buildMeta({
-  title: "Ghost Driver Roblox: What It Is, How to Play & Free Codes",
+  title: "Ghost Driver Roblox: Play Link, PC Controls & Server Size",
   description:
-    "Ghost Driver is a Roblox highway driving game by Tilted Vehicles. See how it works, how to start, the controls, and where to find working codes.",
+    "Play Ghost Driver by Tilted Vehicles on Roblox. Find the official game link, check the 15-player server limit and learn the keys for drifting and first-person view.",
   path: "/ghost-driver-roblox/",
 });
 
@@ -20,8 +20,7 @@ export default function GhostDriverRoblox() {
           Ghost Driver Roblox
         </Marquee>
         <p className="mt-3 text-dim">
-          Ghost Driver is a Roblox driving game by {GAME.developer}. You drive fast
-          on a busy highway, weave through traffic, earn Cash, and buy faster cars.{" "}
+          Ghost Driver is a Roblox highway driving game by {GAME.developer}. Your goal is to weave through traffic without hitting other cars.{" "}
           <a href={SITE.robloxUrl} target="_blank" rel="noopener noreferrer">
             Play it on Roblox
           </a>
@@ -31,14 +30,12 @@ export default function GhostDriverRoblox() {
 
       <HudPanel>
         <Marquee color="active" as="h2" className="text-xl">
-          Quick answer
+          How to find the right game
         </Marquee>
         <p className="mt-4 text-dim">
-          Roblox Ghost Driver is a highway driving game made by {GAME.developer}. You earn
-          Cash by driving close to other cars, then spend it at the dealership. It&apos;s
-          in {GAME.status.toLowerCase()}, so expect bugs and changes. New here? Start
-          with the <Link href="/beginner-guide/">beginner guide</Link> and grab free Cash
-          from the <Link href="/codes/">codes page</Link>.
+          Search Roblox for <strong>Ghost Driver</strong> and look for the verified group {GAME.developer}.
+          If you searched for “Ghost Drive”, add the final “r”.
+          The official game link contains the place ID <strong>137228775845999</strong>.
         </p>
       </HudPanel>
 
@@ -66,8 +63,7 @@ export default function GhostDriverRoblox() {
           ))}
         </ol>
         <p className="mt-3 text-dim">
-          The game is still in {GAME.status.toLowerCase()}, so things can change.
-          Check the <Link href="/updates/">updates page</Link> for the latest.
+          Playing with friends? Each server holds up to 15 players, including you.
         </p>
       </HudPanel>
 
@@ -85,7 +81,7 @@ export default function GhostDriverRoblox() {
 
       <HudPanel>
         <Marquee color="sodium" as="h2" className="text-xl">
-          Controls
+          PC controls
         </Marquee>
         <ul className="mt-4 grid gap-2 sm:grid-cols-2">
           {GAME.controls.map((c) => (
