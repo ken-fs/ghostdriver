@@ -73,9 +73,26 @@ export interface GameCode {
 // same 3 active codes. No new codes.
 // 2026-12-08: re-checked — Beebom (Dec 1) and THG (modified Oct 19) unchanged, same 3
 // active codes. Roblox game updated Dec 8; description has no codes. No new codes.
-export const CODES_LAST_CHECKED = "2026-12-27";
+export const CODES_LAST_CHECKED = "2026-12-29";
 
 export const CODES: GameCode[] = [
+  // Beebom (Dec 25) + Roblox Den (Dec 29) agree on all three codes.
+  // They disagree on the amounts for GARAGES and WINTERUPDATE.
+  {
+    code: "GARAGES",
+    reward: "Cash",
+    status: "active",
+  },
+  {
+    code: "WORTHTHEWAIT",
+    reward: "20,000 Cash",
+    status: "active",
+  },
+  {
+    code: "WINTERUPDATE",
+    reward: "Cash",
+    status: "active",
+  },
   {
     // 100M-visits milestone. 2026-10-26: 2-source — TryHardGuides (Oct 19, NEW)
     // + Beebom. First seen single-source on THG 2026-10-21, held back then.
